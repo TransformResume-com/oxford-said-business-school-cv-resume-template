@@ -10,6 +10,14 @@
 
 A one-page CV for business school applicants and MBA candidates. A centred name and contact line, then education, work experience and additional information in a clear grid: dates on the left, employer and place on one line, italic job title and short achievement bullets.
 
+## Who this is for
+
+Students and graduates of Oxford Said Business School (OXFORD) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Oxford Said Business School resume template, Oxford Said Business School resume, Oxford Said Business School CV, OXFORD resume template, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
